@@ -1,6 +1,9 @@
 # Automatic algorithm in the game:
 The algorithm works according to the known algorithm Dykstra.
 
+
+![dsa_dijkstra_problem 1](https://user-images.githubusercontent.com/44767033/51089312-dd1f3a80-1773-11e9-9672-48bb19701c15.png)
+ 
 Dykstra resolves the problem of finding the shortest route from a point in the graph to a destination
  
 The algorithm helps us choose a path from the player to the fruit in the shortest way possible.
