@@ -1,4 +1,4 @@
-Automatic algorithm in the game:
+![](https://www.google.com/search?q=%D7%A6%D7%99%D7%95%D7%A8+%D7%A9%D7%9C+%D7%A4%D7%A7%D7%9E%D7%9F&tbm=isch&source=iu&ictx=1&fir=4gr6DY8b5jJwLM%253A%252CtkqU6DYlILE1NM%252C_&usg=AI4_-kTy3pHRdVTeVHmTw-4kk5ZL7WkSAA&sa=X&ved=2ahUKEwidgYvCluvfAhUEUlAKHQW5B10Q9QEwAHoECAUQBA#imgrc=4gr6DY8b5jJwLM:)Automatic algorithm in the game:
 The algorithm works according to the known algorithm Dykstra.
 
 Dykstra resolves the problem of finding the shortest route from a point in the graph to a destination
